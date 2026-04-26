@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - LunaFyre</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons/css/all/all.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo">
+        <img src="https://www.image2url.com/r2/default/images/1776964642085-c39b7a37-4abe-4801-ab3f-ea90fb3e3811.jpeg" alt="LunaFyre Logo" class="nav__logo-img" />
+        LUNA<span>FYRE</span>
+      </a>
+      
+      <div class="nav__actions">
+        <button class="nav__theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <i data-lucide="moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Admin Container -->
+  <section class="section" style="padding-top: 8rem; min-height: 100vh;">
+    <div class="container" style="max-width: 1200px;">
+      <div data-admin-container>
+        <!-- Admin dashboard will be rendered here by admin.js -->
+        <div style="text-align: center; padding: 4rem 0;">
+          <i data-lucide="loader" width="48" height="48" style="color: var(--color-primary); animation: spin 1s linear infinite;"></i>
+          <p style="margin-top: 1rem; color: var(--color-text-muted);">Loading admin panel...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

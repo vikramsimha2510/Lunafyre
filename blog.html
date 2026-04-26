@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - LunaFyre</title>
+  <meta name="description" content="Insights on design, development, and digital strategy from the LunaFyre team.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons/css/all/all.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+  <style>
+    .blog-card {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+      transition: all var(--transition-base);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .blog-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--color-primary);
+      box-shadow: var(--shadow-xl);
+    }
+    .blog-card__meta {
+      display: flex;
+      gap: 1rem;
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+      margin-top: auto;
+      padding-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo">
+        <img src="https://www.image2url.com/r2/default/images/1776964642085-c39b7a37-4abe-4801-ab3f-ea90fb3e3811.jpeg" alt="LunaFyre Logo" class="nav__logo-img" />
+        LUNA<span>FYRE</span>
+      </a>
+      
+      <ul class="nav__menu" data-mobile-menu>
+        <li><a href="/" class="nav__link">Home</a></li>
+        <li><a href="/services.html" class="nav__link">Services</a></li>
+        <li><a href="/portfolio.html" class="nav__link">Portfolio</a></li>
+        <li><a href="/process.html" class="nav__link">Process</a></li>
+        <li><a href="/blog.html" class="nav__link active">Blog</a></li>
+        <li><a href="/contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      
+      <div class="nav__actions">
+        <button class="nav__theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <i data-lucide="moon"></i>
+        </button>
+        <a href="/contact.html" class="btn btn-primary">Get Started</a>
+        <button class="nav__menu-toggle" data-menu-toggle aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="section" style="padding-top: 8rem;">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto;" data-reveal>
+        <h1 style="margin-bottom: 1rem;">Insights from the LunaFyre Lab</h1>
+        <p style="font-size: 1.25rem; color: var(--color-text-muted);">
+          Thoughts on design, development, and building digital products that matter.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="portfolio-filters">
+        <button class="btn btn-ghost active" data-blog-filter="All">All</button>
+        <button class="btn btn-ghost" data-blog-filter="Design">Design</button>
+        <button class="btn btn-ghost" data-blog-filter="Dev">Dev</button>
+        <button class="btn btn-ghost" data-blog-filter="Strategy">Strategy</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-3" id="blog-grid">
+        <!-- Dynamically loaded from data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background: var(--color-bg-card); border-top: 1px solid var(--color-border);">
+    <div class="container" style="text-align: center;">
+      <div data-reveal>
+        <h2 style="margin-bottom: 1rem;">Want to Work Together?</h2>
+        <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto 2rem;">
+          Let's create something extraordinary for your brand.
+        </p>
+        <a href="/contact.html" class="btn btn-primary">
+          <i data-lucide="sparkles"></i>
+          Start Your Project
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div>
+          <div class="footer__logo">LUNA<span>FYRE</span></div>
+          <p style="color: var(--color-text-muted); margin-bottom: 1rem;">
+            Ignite the Impossible.
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 style="margin-bottom: 1rem;">Services</h4>
+          <ul class="footer__links">
+            <li><a href="/services.html">Web Design</a></li>
+            <li><a href="/services.html">Brand Identity</a></li>
+            <li><a href="/services.html">Digital Products</a></li>
+            <li><a href="/services.html">UX/UI Design</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 style="margin-bottom: 1rem;">Company</h4>
+          <ul class="footer__links">
+            <li><a href="/portfolio.html">Portfolio</a></li>
+            <li><a href="/process.html">Our Process</a></li>
+            <li><a href="/blog.html">Blog</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        &copy; 2026 LunaFyre. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+  <script type="module">
+    import { getData } from '/src/data.js';
+    
+    let currentFilter = 'All';
+    
+    function renderBlogCard(post) {
+      return `
+        <div class="blog-card" data-category="${post.category}">
+          <span class="badge" style="margin-bottom: 1rem;">${post.category}</span>
+          <h3 style="margin-bottom: 0.75rem;">${post.title}</h3>
+          <p style="color: var(--color-text-muted); flex-grow: 1;">${post.excerpt}</p>
+          <div class="blog-card__meta">
+            <span><i data-lucide="calendar" width="16" height="16"></i> ${post.date}</span>
+            <span><i data-lucide="clock" width="16" height="16"></i> ${post.readTime}</span>
+          </div>
+        </div>
+      `;
+    }
+    
+    function renderBlog(filter = 'All') {
+      const { posts } = getData();
+      const filtered = filter === 'All' ? posts : posts.filter(p => p.category === filter);
+      const container = document.getElementById('blog-grid');
+      
+      if (container) {
+        container.innerHTML = filtered.map(post => renderBlogCard(post)).join('');
+        
+        // Re-initialize Lucide icons
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+      }
+    }
+    
+    // Setup filters
+    document.querySelectorAll('[data-blog-filter]').forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.getAttribute('data-blog-filter');
+        currentFilter = filter;
+        
+        // Update active state
+        document.querySelectorAll('[data-blog-filter]').forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        
+        // Re-render
+        renderBlog(filter);
+      });
+    });
+    
+    // Initial render
+    renderBlog();
+  </script>
+</body>
+</html>

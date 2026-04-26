@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Process - LunaFyre</title>
+  <meta name="description" content="Discover our proven 5-step process for delivering exceptional digital experiences.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons/css/all/all.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+  <style>
+    .process-step {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      padding: 2rem;
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      transition: all var(--transition-base);
+    }
+    .process-step:hover {
+      transform: translateX(8px);
+      border-color: var(--color-primary);
+    }
+    .process-step__number {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 900;
+      color: white;
+    }
+    .faq-item {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      padding: 1.5rem;
+      background: none;
+      border: none;
+      color: var(--color-text);
+      font-size: 1.125rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-answer {
+      padding: 0 1.5rem;
+      max-height: 0;
+      overflow: hidden;
+      transition: all var(--transition-base);
+      color: var(--color-text-muted);
+    }
+    .faq-item.open .faq-answer {
+      padding: 0 1.5rem 1.5rem;
+      max-height: 500px;
+    }
+    @media (max-width: 768px) {
+      .process-step {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .process-step__number {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo">
+        <img src="https://www.image2url.com/r2/default/images/1776964642085-c39b7a37-4abe-4801-ab3f-ea90fb3e3811.jpeg" alt="LunaFyre Logo" class="nav__logo-img" />
+        LUNA<span>FYRE</span>
+      </a>
+      
+      <ul class="nav__menu" data-mobile-menu>
+        <li><a href="/" class="nav__link">Home</a></li>
+        <li><a href="/services.html" class="nav__link">Services</a></li>
+        <li><a href="/portfolio.html" class="nav__link">Portfolio</a></li>
+        <li><a href="/process.html" class="nav__link active">Process</a></li>
+        <li><a href="/blog.html" class="nav__link">Blog</a></li>
+        <li><a href="/contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      
+      <div class="nav__actions">
+        <button class="nav__theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <i data-lucide="moon"></i>
+        </button>
+        <a href="/contact.html" class="btn btn-primary">Get Started</a>
+        <button class="nav__menu-toggle" data-menu-toggle aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="section" style="padding-top: 8rem;">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto;" data-reveal>
+        <h1 style="margin-bottom: 1rem;">Our Process</h1>
+        <p style="font-size: 1.25rem; color: var(--color-text-muted);">
+          A proven 5-step framework that delivers exceptional results, every time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Steps -->
+  <section class="section">
+    <div class="container" style="max-width: 900px;">
+      <!-- Step 1 -->
+      <div class="process-step" data-reveal>
+        <div class="process-step__number">1</div>
+        <div>
+          <h3 style="margin-bottom: 1rem;">
+            <i data-lucide="compass" style="color: var(--color-primary); margin-right: 0.5rem;" width="24" height="24"></i>
+            Discovery & Strategy
+          </h3>
+          <p style="color: var(--color-text-muted);">
+            We start by understanding your business, goals, audience, and competitive landscape. Through workshops and research, we define the strategic foundation for your project.
+          </p>
+          <ul style="color: var(--color-text-muted); margin-top: 1rem; padding-left: 1.5rem;">
+            <li>Stakeholder interviews</li>
+            <li>User research & personas</li>
+            <li>Competitive analysis</li>
+            <li>Project roadmap & timeline</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="process-step" data-reveal>
+        <div class="process-step__number">2</div>
+        <div>
+          <h3 style="margin-bottom: 1rem;">
+            <i data-lucide="pen-tool" style="color: var(--color-secondary); margin-right: 0.5rem;" width="24" height="24"></i>
+            Design & Prototype
+          </h3>
+          <p style="color: var(--color-text-muted);">
+            We translate strategy into visual concepts. Starting with wireframes, we iterate to high-fidelity designs and interactive prototypes you can click through.
+          </p>
+          <ul style="color: var(--color-text-muted); margin-top: 1rem; padding-left: 1.5rem;">
+            <li>Wireframes & user flows</li>
+            <li>Visual design exploration</li>
+            <li>Interactive prototypes</li>
+            <li>Design system creation</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="process-step" data-reveal>
+        <div class="process-step__number">3</div>
+        <div>
+          <h3 style="margin-bottom: 1rem;">
+            <i data-lucide="code" style="color: var(--color-accent); margin-right: 0.5rem;" width="24" height="24"></i>
+            Build & Develop
+          </h3>
+          <p style="color: var(--color-text-muted);">
+            Our developers bring designs to life with clean, performant code. We build with modern frameworks, best practices, and a mobile-first approach.
+          </p>
+          <ul style="color: var(--color-text-muted); margin-top: 1rem; padding-left: 1.5rem;">
+            <li>Frontend development</li>
+            <li>Backend integration</li>
+            <li>CMS setup & training</li>
+            <li>Performance optimization</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="process-step" data-reveal>
+        <div class="process-step__number">4</div>
+        <div>
+          <h3 style="margin-bottom: 1rem;">
+            <i data-lucide="check-circle" style="color: var(--color-primary); margin-right: 0.5rem;" width="24" height="24"></i>
+            Test & Refine
+          </h3>
+          <p style="color: var(--color-text-muted);">
+            Before launch, we rigorously test across devices, browsers, and scenarios. We refine based on feedback and ensure everything works flawlessly.
+          </p>
+          <ul style="color: var(--color-text-muted); margin-top: 1rem; padding-left: 1.5rem;">
+            <li>Cross-browser testing</li>
+            <li>Mobile responsiveness check</li>
+            <li>Performance audits</li>
+            <li>User acceptance testing</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="process-step" data-reveal>
+        <div class="process-step__number">5</div>
+        <div>
+          <h3 style="margin-bottom: 1rem;">
+            <i data-lucide="rocket" style="color: var(--color-secondary); margin-right: 0.5rem;" width="24" height="24"></i>
+            Launch & Grow
+          </h3>
+          <p style="color: var(--color-text-muted);">
+            We deploy your project to production and monitor closely. Post-launch, we provide support, analytics insights, and ongoing optimization.
+          </p>
+          <ul style="color: var(--color-text-muted); margin-top: 1rem; padding-left: 1.5rem;">
+            <li>Production deployment</li>
+            <li>Analytics & monitoring setup</li>
+            <li>Training & documentation</li>
+            <li>Ongoing support & optimization</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="background: var(--color-bg-card); border-top: 1px solid var(--color-border);">
+    <div class="container" style="max-width: 800px;">
+      <div style="text-align: center; margin-bottom: 3rem;" data-reveal>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+          How long does a typical project take?
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Most projects take 6-12 weeks from kickoff to launch, depending on scope and complexity. We'll provide a detailed timeline during the discovery phase.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+          What's your pricing model?
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>We offer fixed-price project quotes based on scope, as well as monthly retainers for ongoing work. Every project starts with a free consultation to understand your needs.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+          Do you offer post-launch support?
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! We offer 30 days of complimentary support after launch, plus ongoing maintenance packages for continued optimization and updates.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+          Can you work with our existing team?
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely. We collaborate seamlessly with in-house teams, whether you need design support, development help, or strategic guidance.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+          What technologies do you use?
+          <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>We're technology-agnostic and choose the best tools for each project. Common stack includes React, Next.js, Vue, Node.js, and modern CMS platforms like Contentful and Sanity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container" style="text-align: center;">
+      <div data-reveal>
+        <h2 style="margin-bottom: 1rem;">Ready to Start Your Project?</h2>
+        <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto 2rem;">
+          Let's discuss your goals and map out the perfect approach.
+        </p>
+        <a href="/contact.html" class="btn btn-primary">
+          <i data-lucide="calendar"></i>
+          Schedule a Call
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div>
+          <div class="footer__logo">LUNA<span>FYRE</span></div>
+          <p style="color: var(--color-text-muted); margin-bottom: 1rem;">
+            Ignite the Impossible.
+          </p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 style="margin-bottom: 1rem;">Services</h4>
+          <ul class="footer__links">
+            <li><a href="/services.html">Web Design</a></li>
+            <li><a href="/services.html">Brand Identity</a></li>
+            <li><a href="/services.html">Digital Products</a></li>
+            <li><a href="/services.html">UX/UI Design</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 style="margin-bottom: 1rem;">Company</h4>
+          <ul class="footer__links">
+            <li><a href="/portfolio.html">Portfolio</a></li>
+            <li><a href="/process.html">Our Process</a></li>
+            <li><a href="/blog.html">Blog</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        &copy; 2026 LunaFyre. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
